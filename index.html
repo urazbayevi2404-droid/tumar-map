@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Петропавловск — карта мест домогательств</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/config.js"></script>
+  </head>
+  <body>
+    <div class="app">
+      <header class="banner">
+        <h1>
+          <span>Помните</span> места, где вы столкнулись с домогательством
+        </h1>
+        <p class="hint">
+          Петропавловск и Северо-Казахстанская область — кликните по карте,
+          чтобы отметить место. Метки хранятся только в вашем браузере
+          (localStorage).
+        </p>
+      </header>
+      <div class="map-wrap">
+        <div id="map" role="application" aria-label="Карта Петропавловска"></div>
+      </div>
+      <p id="status" class="status-bar">Загрузка…</p>
+    </div>
+    <script src="js/app.js"></script>
+  </body>
+</html>
